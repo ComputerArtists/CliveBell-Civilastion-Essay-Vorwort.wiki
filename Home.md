@@ -28,7 +28,7 @@ Die Skripte übersetzen diese Gedankenwelt in abstrakte, dynamische Kunst – te
    - `timeline.txt` → für Idee 5  
    - `network_texts.txt` → für Idee 3  
    - `manuscript.txt` → für Idee 4  
-   - Bilddateien (z. B. `page4.png` bis `page11.png`) → für Idee 5 (aus deinem PDF extrahiert)
+   - Bilddateien (z. B. `page4.png` bis `page11.png`) → für Idee 5 (aus der PDF extrahiert)
 
 4. **Starten**  
    - Öffne eine `.pde`-Datei in Processing  
@@ -46,7 +46,7 @@ Manche Skripte haben zusätzliche Steuerung (z. B. MouseX/Y, U/D für Tiefe).
 
 ## Die 7 Visualisierungen – Kurzübersicht
 
-1. **Evolution der Ideen – Rekursiver Baum**  
+1. **[Evolution der Ideen – Rekursiver Baum](EvolutionderIdeen–RekursiverBaum)**  
    - Der Baum wächst aus Bells Jugendidee zur finalen *Civilization*  
    - Features: Rekursion, Nachtmodus, Glow, Maus-Interaktion
 
