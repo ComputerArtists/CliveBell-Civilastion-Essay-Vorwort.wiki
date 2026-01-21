@@ -52,3 +52,39 @@ CASSIS, April 1927.
 Das Skript fängt Bells melancholischen, fast zeremoniellen Abschied ein: Das Verbrennen als bewusste Reduktion auf das Essentielle – aus Asche und Rauch entsteht Klarheit.
 
 → Eine stille, dramatische Hommage an den Moment, in dem das Alte endgültig weicht, damit das Neue atmen kann. 🔥📜
+
+Virginia Woolf:
+
+[A Room of One's Own - Woolf, Virginia Published](http://seas3.elte.hu/coursematerial/PikliNatalia/Virginia_Woolf_-_A_Room_of_Ones_Own.pdf)
+
+[VIRGINIA WOOLF - Collected Essays](https://archive.org/download/in.ernet.dli.2015.460958/2015.460958.Collected-Essays.pdf)
+
+[THREE GUINEAS](https://www.blackwellpublishing.com/content/bpl_images/content_store/sample_chapter/9780631177241/woolf.pdf)
+
+Clive Bell Manuskript:
+
+[Clive Bell's Memoir of Annie Raven-Hill - Taylor & Francis](https://www.tandfonline.com/doi/abs/10.1080/0013838X.2019.1658944)
+
+[Selected Letters of Clive Bell: Art, Love and War in Bloomsbury ...](https://dokumen.pub/selected-letters-of-clive-bell-art-love-and-war-in-bloomsbury-9781399515986.html)
+
+[The Charleston Bulletin Supplements, by Virginia Woolf and Quentin ...](https://oars.uos.ac.uk/171/1/Review%20of%20%27Charleston%20Bulletin%20Supplements%27%20ed.%20Claudia%20Olk.by%20Gill%20Lowe%20pdf.pdf)
+
+Clive Bell The New Renaissance:
+
+[Bloomsbury Group - Literary Theory and Criticism](https://literariness.org/2020/11/12/bloomsbury-group/)
+
+[Virginia Woolf's “Modernist Renaissance” in “Anon”: A Singular ...](https://journals.openedition.org/sillagescritiques/16394)
+
+[Gardens in the Work of Virginia Woolf - UCL Discovery](https://discovery.ucl.ac.uk/10046712/1/Jakubowicz_10046712_thesis.Redacted.pdf)
+
+Clive Bell Art:
+
+[Art and Significant Form - Timothy Quigley](http://timothyquigley.net/vcs/bell-asf.pdf)
+
+[Art : Bell, Clive, 1881-1964 : Free Download, Borrow, and Streaming](https://archive.org/details/art00bell)
+
+[The Project Gutenberg eBook of Art, by Clive Bell](https://www.gutenberg.org/files/16917/16917-h/16917-h.htm)
+
+Clive Bell On British Freedom:
+
+[On British Freedom : Bell Clive - Internet Archive](https://archive.org/details/in.ernet.dli.2015.503154)
