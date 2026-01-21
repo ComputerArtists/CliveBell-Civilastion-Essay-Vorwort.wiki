@@ -1,5 +1,5 @@
 ## Post-Impressionistische Inspiration – Abstrakte Kunst-Explosion
-
+Geschichte der Kunst
 ### Konzept
 Das Skript visualisiert Bells Übergang vom figürlichen Denken zum Abstrakten – ein zentraler Moment in seiner intellektuellen Biografie, wie er ihn in der Widmung beschreibt (Seiten 4–5 der PDF):
 
@@ -72,3 +72,8 @@ Wassily Kandinky's Schriften.
 
 Geschichte der Kunst:
 
+[Geschichte der Malerei - Von der Renaissance bis heute](https://www.ullmannmedien.com/wp-content/uploads/2013/06/leseprobe-geschichte-der-malerei-hfullmann-978-3-8480-0425-6.pdf)
+
+[Stelzer_Vorgeschichte der abstrakten Kunst](https://www.kunstgeschichte-ejournal.net/210/2/Stelzer_Vorgeschichte_der_abstrakten_Kunst.pdf)
+
+[Geschichte der Deutschen Kunst](https://archive.org/download/geschichtederdeu01dehiuoft/geschichtederdeu01dehiuoft.pdf)
