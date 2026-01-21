@@ -37,3 +37,38 @@ Das Skript zeigt diese Transformation als **Kandinsky-inspirierte Explosion**:
 Das Skript fängt Bells künstlerischen Wendepunkt ein: Die Post-Impressionisten lösen die Explosion aus – vom Gegenständlichen zum Abstrakten, vom Plan zum Wesentlichen.
 
 → Eine Hommage an den Moment, in dem Bell erkannte: „my subject was unmanageable“ – und daraus Kunst wurde. 🎨🌀
+
+Clive Bell Biografien:
+
+[Clive Bell - The Eliot–Hale Letters](https://tseliot.com/the-eliot-hale-letters/bio/clive-bell)
+
+[Clive Bell - Wikipedia](https://de.wikipedia.org/wiki/Clive_Bell)
+
+[Clive Bell and the Making of Modernism: A Biography - Mark Hussey](https://books.google.com/books/about/Clive_Bell_and_the_Making_of_Modernism.html?id=8Kx6zgEACAAJ)
+
+Post-Impressionist Exhibitions:
+
+[Notes on the post-impressionist painters, Grafton Galleries, 1910-11](https://upload.wikimedia.org/wikipedia/commons/8/80/Notes_on_the_post-impressionist_painters%2C_Grafton_Galleries%2C_1910-11_%28IA_notesonpostimpre00holm%29.pdf)
+
+[Post-Impressionism - Mission 17](http://www.mission17.org/documents/Arnason3PostImpressionism.pdf)
+
+[This lecture provides a quick introduction to Impressionism, the Post](https://www.shafe.co.uk/wp-content/uploads/02-Impressionism-Post-Impressionism-and-Fauvism.pdf)
+
+Clive Bell Wassily Kandinsky:
+
+[Art and Philosophy Formalist Theory - Wassily Kandinsky - Scribd](https://www.scribd.com/document/436167717/Art-and-Philosophy-Formalist-Theory)
+
+[Clive Bell - Spartacus Educational](https://spartacus-educational.com/JbellC.htm)
+
+[Triangular purple shape | TLS - Times Literary Supplement](https://www.the-tls.com/arts/visual-arts/triangular-purple-shape)
+
+Wassily Kandinky's Schriften.
+
+[wassily kandinsky - Monoskop](https://monoskop.org/images/5/53/Kandinsky_Wassily_Sounds.pdf)
+
+[Kandinsky, Wassily: Über das Geistige in der Kunst](https://digi.ub.uni-heidelberg.de/diglit/kandinsky1912)
+
+[Wassily Kandinsky, Briefe, PDF, 85 KB - Sammlung Im Obersteg](https://www.yumpu.com/de/document/view/21619359/wassily-kandinsky-briefe-pdf-85-kb-sammlung-im-obersteg)
+
+Geschichte der Kunst:
+
