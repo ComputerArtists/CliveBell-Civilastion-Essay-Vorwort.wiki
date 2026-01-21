@@ -58,7 +58,7 @@ Manche Skripte haben zusätzliche Steuerung (z. B. MouseX/Y, U/D für Tiefe).
    - Grüne Knoten & Texte aus `network_texts.txt`  
    - Langsames Fade-Out, dynamische Texte
 
-4. **Das Verbrennen des Manuskripts – Feuer & Rauch**  
+4. **[Das Verbrennen des Manuskripts – Feuer & Rauch](DasVerbrennendesManuskripts–Feuer&Rauch)**  
    - Langsames Verbrennen des Textes aus `manuscript.txt`  
    - Starkes Glow, Rauch, dramatische Asche-Partikel
 
