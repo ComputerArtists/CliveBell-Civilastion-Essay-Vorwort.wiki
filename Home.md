@@ -50,7 +50,7 @@ Manche Skripte haben zusätzliche Steuerung (z. B. MouseX/Y, U/D für Tiefe).
    - Der Baum wächst aus Bells Jugendidee zur finalen *Civilization*  
    - Features: Rekursion, Nachtmodus, Glow, Maus-Interaktion
 
-2. **Der Einfluss des Krieges – Vorher-Nachher**  
+2. **[Der Einfluss des Krieges – Vorher-Nachher](DerEinflussdesKrieges–Vorher-Nachher)**  
    - Harmonie (Punkte) → Disruption (Linien) → Abstrakte Ordnung (Flächen)  
    - Kandinsky-inspiriert, zyklisch, Crossfade
 
