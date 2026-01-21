@@ -42,3 +42,35 @@ concerned for the fate of humanity
 Das Skript fängt die Essenz der Widmung ein: Eine langsame, zarte, aber dauerhafte Verbindung – Gedanken, die kommen und gehen, aber im Netzwerk der Freundschaft erhalten bleiben.
 
 → Eine leise Hommage an Woolf und Bell – und daran, wie Ideen in persönlicher Nähe reifen.
+
+Sozialismus:
+
+[Sozialismus | bpb.de](https://www.bpb.de/kurz-knapp/lexika/politiklexikon/18235/sozialismus/)
+
+[Sozialismus als Ausgang der Menschheit aus ihrer ...](https://www.rosalux.de/news/id/50895/sozialismus-als-ausgang-der-menschheit-aus-ihrer-selbstverschuldeten-unmuendigkeit)
+
+[Sozialismus | Politik für Kinder, einfach erklärt - HanisauLand.de](https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/s/sozialismus.html)
+
+Sozialismus in der Kunst:
+
+[Forschungsbereich „Bildwelten im Sozialismus“ - Universität Hamburg](https://www.geschichte.uni-hamburg.de/arbeitsbereiche/europaeische-geschichte/forschung/bildwelten/ressourcen/forschungsprofil-fliesstext-aktuell.pdf)
+
+[Kunst und Künstler in der sozialistischen Gesellschaft aus der Sicht ...](https://www.ssoar.info/ssoar/bitstream/document/40070/1/ssoar-1987-gunther_et_al-Kunst_und_Kunstler_in_der.pdf)
+
+[Forschungsbereich „Bildwelten im Sozialismus“ - Universität Hamburg](https://www.geschichte.uni-hamburg.de/arbeitsbereiche/europaeische-geschichte/forschung/bildwelten/ressourcen/forschungsprofil-fliesstext-aktuell.pdf)
+
+Sozialismus Clive Bell:
+
+[GLOBALISIERUNG DES AUTORITARISMUS](https://www.rosalux.de/fileadmin/rls_uploads/pdfs/Studien/Studien_6-19_Globalisierung.pdf)
+
+[Pädagogik, schöne Literatur und menschliches Glück ... - peDOCS](https://www.pedocs.de/volltexte/2022/25837/pdf/Biller_1991_Paedagogik_schoene_Literatur.pdf)
+
+[Das Unheimliche in der Stadt](https://www.db-thueringen.de/servlets/MCRFileNodeServlet/dbt_derivate_00029809/Sammelmappe1.pdf)
+
+Sozialismus Bauhaus:
+
+[Ende der Mystifizierung: Wie das Bauhaus mit ... - Monopol Magazin](https://www.monopol-magazin.de/bauhaus-nationalsozialismus-ende-der-mystifizierung)
+
+[Das Bauhaus und der soziale Gedanke - Berliner Mietergemeinschaft](https://www.bmgev.de/mieterecho/alle-ausgaben/2019/me-single/article/das-bauhaus-und-der-soziale-gedanke/)
+
+[Das Bauhaus – eine gesamtdeutsche Kultstätte - Goethe-Institut](https://www.goethe.de/ins/ru/de/kul/mag/bhs/20605441.html)
