@@ -62,7 +62,7 @@ Manche Skripte haben zusätzliche Steuerung (z. B. MouseX/Y, U/D für Tiefe).
    - Langsames Verbrennen des Textes aus `manuscript.txt`  
    - Starkes Glow, Rauch, dramatische Asche-Partikel
 
-5. **Historische Zeitlinie – Interaktive Entwicklung**  
+5. **[Historische Zeitlinie – Interaktive Entwicklung](HistorischeZeitlinie–InteraktiveEntwicklung)**  
    - Daten aus `timeline.txt` (Beschreibung / Jahr / Bild)  
    - Wandender Pointer, Crossfade-Bilder, MouseY-Speed, MouseX im Pause
 
