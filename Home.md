@@ -70,7 +70,7 @@ Manche Skripte haben zusätzliche Steuerung (z. B. MouseX/Y, U/D für Tiefe).
    - Figuren ziehen sich zusammen → Chaos → Neue Ordnung  
    - Nachtmodus, starker Neon-Glow, zyklisch
 
-7. **Post-Impressionistische Inspiration – Abstrakte Explosion**  
+7. **[Post-Impressionistische Inspiration – Abstrakte Explosion](Post-ImpressionistischeInspiration–AbstrakteExplosion)**  
    - Figurativ → Punkte → Linien → Flächen  
    - Kandinsky pur: Farbklang, Rhythmus, Rotation, Transparenz
 
