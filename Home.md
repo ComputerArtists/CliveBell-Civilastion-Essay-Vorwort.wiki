@@ -66,7 +66,7 @@ Manche Skripte haben zusätzliche Steuerung (z. B. MouseX/Y, U/D für Tiefe).
    - Daten aus `timeline.txt` (Beschreibung / Jahr / Bild)  
    - Wandender Pointer, Crossfade-Bilder, MouseY-Speed, MouseX im Pause
 
-6. **Sozialismus & Menschheit – Kollektive Figuren**  
+6. **[Sozialismus & Menschheit – Kollektive Figuren](Sozialismus&Menschheit–KollektiveFiguren)**  
    - Figuren ziehen sich zusammen → Chaos → Neue Ordnung  
    - Nachtmodus, starker Neon-Glow, zyklisch
 
