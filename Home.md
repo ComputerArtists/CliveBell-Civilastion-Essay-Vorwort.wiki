@@ -54,7 +54,7 @@ Manche Skripte haben zusätzliche Steuerung (z. B. MouseX/Y, U/D für Tiefe).
    - Harmonie (Punkte) → Disruption (Linien) → Abstrakte Ordnung (Flächen)  
    - Kandinsky-inspiriert, zyklisch, Crossfade
 
-3. **Widmung an Virginia Woolf – Freundschaftsnetzwerk**  
+3. **[Widmung an Virginia Woolf – Freundschaftsnetzwerk](WidmunganVirginiaWoolf–Freundschaftsnetzwerk)**  
    - Grüne Knoten & Texte aus `network_texts.txt`  
    - Langsames Fade-Out, dynamische Texte
 
